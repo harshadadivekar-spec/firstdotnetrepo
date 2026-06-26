@@ -39,5 +39,9 @@ pipeline {
             echo "Build, TEst and Publish stages completed successfully."
         }
     }
-
+stage("Publish") {
+            steps {
+                // Example :Copy files to deployment server
+                bat 'xcpoy /E /Y publish\\* c:\\inetpub\\wwwroot\\firstdotnetproject\\'
 }
+
